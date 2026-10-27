@@ -4729,6 +4729,22 @@
           "name": "عمر القزابري"
         },
         {
+          "date": "2026-10-27T00:00:00.000000Z",
+          "id": 658,
+          "letter": "ع",
+          "moshaf": [
+            {
+              "id": 658,
+              "moshaf_type": 11,
+              "name": "حفص عن عاصم - مرتل",
+              "server": "https://media.way2quran.com/abdul-rahman-musaad/hafs-an-asim/",
+              "surah_list": "11,15,17,25,32,49,67,73,78,87,88,93,94,95,100,101,107,112,113,114",
+              "surah_total": 20
+            }
+          ],
+          "name": "عبدالرحمن مسعد"
+        },
+        {
           "date": "2025-08-30T21:47:54.000000Z",
           "id": 81,
           "letter": "ف",
